@@ -1,0 +1,17 @@
+package org.example;
+
+import dev.langchain4j.model.openai.OpenAiChatModel;
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class LLMTest {
+
+    @Test
+    public void helloWorld(){
+        OpenAiChatModel model = OpenAiChatModel.builder()
+                .baseUrl("http://langchain4j.dev/demo/openai/v1").modelName("gpt-4o-mini").build();
+        String answer = model.chat( "你是谁");
+        System.out.println(answer);
+    }
+}
