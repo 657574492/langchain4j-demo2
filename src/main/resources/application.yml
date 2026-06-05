@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: langchain4j-demo2
+
+logging:
+  level:
+    root: INFO
+    org.example: DEBUG
