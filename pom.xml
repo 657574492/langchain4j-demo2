@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.2.5</version>
+        <version>3.4.3</version>
         <relativePath/>
     </parent>
 
@@ -24,7 +24,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <spring-boot.version>3.2.6</spring-boot.version>
+        <spring-boot.version>3.4.3</spring-boot.version>
         <knife4j.version>4.3.0</knife4j.version>
         <langchain4j.version>1.0.0-beta4</langchain4j.version>
         <mybatis-plus.version>3.5.11</mybatis-plus.version>
@@ -57,12 +57,11 @@
             <artifactId>knife4j-openapi3-jakarta-spring-boot-starter</artifactId>
             <version>${knife4j.version}</version>
         </dependency>
-        <!-- 基于 open-ai 的 langchain4j 接口:ChatGPT、deepseek 都是 open-ai 标准下的大模型 -->
         <dependency>
             <groupId>dev.langchain4j</groupId>
-            <artifactId>langchain4j-open-ai</artifactId>
-            <version>1.15.1</version>
+            <artifactId>langchain4j-open-ai-spring-boot-starter</artifactId>
         </dependency>
+
     </dependencies>
     <dependencyManagement>
         <dependencies>
