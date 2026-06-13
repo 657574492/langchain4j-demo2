@@ -14,8 +14,15 @@ logging:
 langchain4j:
   open-ai:
     chat-model:
-      api-key: demo
-      base-url: http://langchain4j.dev/demo/openai/v1
-      model-name: gpt-4o-mini
+      api-key: sk-0fa47977705744239d8909afcaf70991
+      base-url: https://api.deepseek.com
+      model-name: deepseek-v4-pro
       log-requests: true
       log-responses: true
+
+  # 通义千问（阿里云百炼平台）
+  community:
+    dashscope:
+      chat-model:
+        api-key: sk-ws-H.REDERIE.QIkm.MEQCIFWoRnXDuiHOj3uDSEuzI9EmwvGFvKKYCh3B0Ff1O2ewAiAnoA-F7BXIHkcAUmDMUQlJme8obNDU6A_w8WHF4M1MjA
+        model-name: qwen-max
