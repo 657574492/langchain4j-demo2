@@ -7,6 +7,7 @@ import dev.langchain4j.memory.chat.MessageWindowChatMemory;
 import dev.langchain4j.model.chat.response.ChatResponse;
 import dev.langchain4j.service.AiServices;
 import org.example.aiserivce.Assistant;
+import org.example.chatmemory.SeparateAssistant;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -62,5 +63,17 @@ public class ChatMemoryTest {
         System.out.println(answer);
         String answer2 = assistant.chat( "你知道我是谁吗? ");
         System.out.println(answer2);
+    }
+
+    @Autowired
+    SeparateAssistant separateAssistant;
+    @Test
+    public void chatMemory5(){
+        String answer = separateAssistant.chat(1,"我是玄参");
+        System.out.println(answer);
+        String answer2 = separateAssistant.chat( 1, "你道我是谁吗? ");
+        System.out.println(answer2);
+        String answer3 = separateAssistant.chat(  2,  "你知道我是谁吗? ");
+        System.out.println(answer3);
     }
 }
